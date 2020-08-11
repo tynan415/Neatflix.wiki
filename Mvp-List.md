@@ -1,9 +1,9 @@
 1. ## * Hosting on Heroku
 
 1. ## * Display Videos
-* styling
+   * styling
 1. ## * Genres
-* styling
+   * styling
 1. ## * Search
 
 1. ## * MyList (CRUD)
