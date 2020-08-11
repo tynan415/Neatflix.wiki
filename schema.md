@@ -19,6 +19,11 @@
 | `liked`       | boolean   |                       |
 | `description` | string    | not null              |
 | `created at`  | datetime  | not null              |
-|               |           |                       |
+
+#`likes`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `user_id`   | integer   | not null foreign key  |
 
 
