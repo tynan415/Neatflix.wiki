@@ -11,3 +11,14 @@
 | `updated_at`      | datetime  | not null                  |
 
 # `video`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `genre`       | string    | not null              |
+| `rating`      | integer   |                       |
+| `liked`       | boolean   |                       |
+| `description` | string    | not null              |
+| `created at`  | datetime  | not null              |
+|               |           |                       |
+
+
