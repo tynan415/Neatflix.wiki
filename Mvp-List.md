@@ -1,5 +1,7 @@
 1. ## Hosting on Heroku
 
+1. ## new acount creation/login
+   * demo login
 1. ## Display Videos
    * styling
 1. ##  Genres
