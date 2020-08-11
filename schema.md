@@ -20,10 +20,16 @@
 | `description` | string    | not null              |
 | `created at`  | datetime  | not null              |
 
-#`likes`
+# `likes`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `user_id`   | integer   | not null, foreign key |
 | `movie_id`  | integer   | not null,foreign key  |
 
+# `genre`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `type`        | string    | not null              |
+| `description` | string    | not null              |
