@@ -1,11 +1,11 @@
-# Hosting on Heroku
+## * Hosting on Heroku
 
-# Display Videos
+## * Display Videos
 
-# Genres
+## * Genres
 
-# Search
+## * Search
 
-# MyList (CRUD)
+## * MyList (CRUD)
 
-# Bonus: Profile
+## * Bonus: Profile
