@@ -4,7 +4,7 @@
     * `navbar`
     * (main page)
 
-The following routes, defined in root, will render components under the NavBar
+ The following routes, defined in root, will render components under the NavBar
  * / 
   * splash page 
  * /login
