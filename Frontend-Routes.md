@@ -16,6 +16,6 @@
  * /profile
    * user profile page
  * /search 
-   * search page for movies
+   * search page for movies 
 
   
