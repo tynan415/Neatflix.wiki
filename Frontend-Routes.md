@@ -3,7 +3,6 @@
    * `Root`
     * `navbar`
     * (main page)
-    * `footer`
 
 The following routes, defined in root, will render components under the NavBar
  * / 
