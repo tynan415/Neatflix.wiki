@@ -3,12 +3,12 @@
 1. ## new acount creation/login (7/17/20) 1 day
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
-   * Users can't use certain features without logging in (creating chirps & likes)
+   * Users can't use my list without logging in 
 1. ## Display Videos (7/18/20) 1 day
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
-1. ##  Genres (7/19/20) 1 day
+1. ##  Genres (7/19/20) 1 day 
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
