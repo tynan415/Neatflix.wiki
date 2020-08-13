@@ -11,7 +11,7 @@
 1. ##  Genres (7/19/20) 1 day 
    * Adequate styling
    * displays movies by genre
-   * genres should also be search option
+   * displays movies with like genres first
 1. ## Search (7/20/20) 1 day
    * Adequate styling
    * Smooth, bug-free navigation
