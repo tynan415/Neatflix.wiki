@@ -6,22 +6,22 @@
    * Users can't use my list without logging in 
 1. ## Display Videos (7/18/20) 1 day
    * Adequate styling
-   * Smooth, bug-free navigation
-   * Adequate and appropriate seeds to demonstrate the feature
+   * Smooth, bug-free 
+   * hover over videos for preview
 1. ##  Genres (7/19/20) 1 day 
    * Adequate styling
-   * Smooth, bug-free navigation
-   * Adequate and appropriate seeds to demonstrate the feature
+   * displays movies by genre
+   * genres should also be search option
 1. ## Search (7/20/20) 1 day
    * Adequate styling
    * Smooth, bug-free navigation
-   * Adequate and appropriate seeds to demonstrate the feature
+   * when something is searched for it the results are displayed seemlessly from main page
 1. ## MyList (CRUD) (7/21/20) 1 day
    * Adequate styling
    * Smooth, bug-free navigation
-   * Adequate and appropriate seeds to demonstrate the feature
+   * can add movies to list from main page when hovering over
 1. ## Bonus: Profile (7/22/20) 1 day
    * Adequate styling
    * Smooth, bug-free navigation
-   * Adequate and appropriate seeds to demonstrate the feature
+   * can update account and profile settings
 1. ## productionREADme (7/18/20) 0.5 day
