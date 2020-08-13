@@ -3,8 +3,8 @@
    * `Root`
      * `navbar`
      * (main page)
-   * /login
-     * login form
+   * /login - on navBar
+     * login form - own popup
 
  The following routes, defined in root, will render components under the NavBar
  * / 
