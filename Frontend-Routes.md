@@ -3,16 +3,15 @@
    * `Root`
      * `navbar`
      * (main page)
-
+   * /login
+     * login form
  The following routes, defined in root, will render components under the NavBar
  * / 
    * splash page 
- * /login
-   * login form
  * /sign up
    * sign up form
  * /home/:user_id
-   * main page 
+   * main page -my list will be edited and update from either this or the profile 
  * /profile
    * user profile page
  * /search 
