@@ -40,4 +40,7 @@
         session: {
             // current_user
         }
+        errors: {
+            errors: array of errors
+        }
     }
