@@ -5,12 +5,11 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
-| `my_list_id`      | integer   | not null, foreign key     |
 | `password_digest` | string    | not null,                 |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-  * `my_list_id`- points to list belonging to user
+ 
 
 # `videos`
 | column name   | data type | details               |
