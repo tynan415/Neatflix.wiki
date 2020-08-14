@@ -1,6 +1,6 @@
  # Frontend routes
   my components are orginized as follows
-   * root
+   * `/`
      * navbar
      * (main page)
    * `/login` - on navBar
