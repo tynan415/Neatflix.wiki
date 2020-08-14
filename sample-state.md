@@ -1,6 +1,6 @@
 # sample state
 
-    `entities` : {
+    entities: {
        
           movies: {
             1: {
@@ -27,7 +27,7 @@
             }
         }
 
-        my_list: {
+        myList: {
             movies: [queue of movie ids]
         }
 
