@@ -1,4 +1,4 @@
-### Neatflix a place to watch all your favorite shows and movies.
+### Neatflix a place to watch all your favorite shows and movies, without ever leaving the comfort of home.
 
 1. ## Hosting on Heroku
 
