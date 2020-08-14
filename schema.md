@@ -30,7 +30,7 @@
   * `user_id` - points to users table
   * `video_id` - points to videos table
 
-# `genre`
+# `genres`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
