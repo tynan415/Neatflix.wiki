@@ -12,7 +12,9 @@
  * `/signUp`
    * sign up form
  * `/home/:userId`
-   * main page -my list will be edited and update from either this or the profile 
+   * main page -my list will be edited and update from either this or the profile
+ * `/video/:videoId`
+   * video pop out 
  * `/profile/:userId`
    * user profile page
  * `/search` 
