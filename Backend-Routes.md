@@ -10,5 +10,9 @@
   ### users 
 * `post - /api/users` - sign up 
 * `get - /api/users` - user profile page
-
-
+  ### likes 
+* `post - /api/likes` - like 
+* `delete- /api/likes` - unlike
+  ### my_list 
+* `post - /api/my_list` - add video
+* `delete - /api/my_list` - remove video
