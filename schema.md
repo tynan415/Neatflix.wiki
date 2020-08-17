@@ -34,7 +34,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `type`        | string    | not null              |
+| `name`        | string    | not null              |
 | `description` | string    | not null              |
 
 # `my_list`
